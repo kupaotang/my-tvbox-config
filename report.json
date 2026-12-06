@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:47:31.494187+00:00",
+  "generated_at": "2026-12-06T23:52:49.939881+00:00",
   "config_sources": [
     {
       "url": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
@@ -81,26 +81,26 @@
       "reason": "地址可访问，未验证实际解析"
     },
     {
-      "name": "冰豆",
-      "url": "https://bd.jx.cn/?url=",
-      "ok": true,
-      "reason": "地址可访问，未验证实际解析"
-    },
-    {
       "name": "咸鱼",
       "url": "https://jx.xymp4.cc/?url=",
       "ok": true,
       "reason": "地址可访问，未验证实际解析"
     },
     {
-      "name": "夜幕",
-      "url": "https://yemu.xyz/?url=",
+      "name": "冰豆",
+      "url": "https://bd.jx.cn/?url=",
       "ok": true,
       "reason": "地址可访问，未验证实际解析"
     },
     {
       "name": "七七",
       "url": "https://jx.77flv.cc/?url=",
+      "ok": true,
+      "reason": "地址可访问，未验证实际解析"
+    },
+    {
+      "name": "夜幕",
+      "url": "https://yemu.xyz/?url=",
       "ok": true,
       "reason": "地址可访问，未验证实际解析"
     },
@@ -117,10 +117,22 @@
       "reason": "HTTPSConnectionPool(host='jx.777jiexi.com', port=443): Max retries exceeded with url: /player/?url= (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
-      "name": "jsonplayer",
-      "url": "https://jx.jsonplayer.com/player/?url=",
+      "name": "二",
+      "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url=",
       "ok": false,
-      "reason": "HTTPSConnectionPool(host='jx.jsonplayer.com', port=443): Max retries exceeded with url: /player/?url= (Caused by NameResolutionError(\"HTTPSConnection(host='jx.jsonplayer.com', port=443): Failed to resolve 'jx.jsonplayer.com' ([Errno -2] Name or service not known)\"))"
+      "reason": "HTTPConnectionPool(host='110.42.7.182', port=880): Max retries exceeded with url: /api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='110.42.7.182', port=880) at 0x706368cdf010>, 'Connection to 110.42.7.182 timed out. (connect timeout=10)'))"
+    },
+    {
+      "name": "小",
+      "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url=",
+      "ok": false,
+      "reason": "HTTPConnectionPool(host='43.136.176.188', port=91): Max retries exceeded with url: /api/?key=4ef232e96172b0bda78d393c695fe7c4&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='43.136.176.188', port=91) at 0x706365ae9650>, 'Connection to 43.136.176.188 timed out. (connect timeout=10)'))"
+    },
+    {
+      "name": "王",
+      "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url=",
+      "ok": false,
+      "reason": "HTTPConnectionPool(host='122.228.84.103', port=7777): Max retries exceeded with url: /api/?key=4Dk5tdayvY6NZufEMG&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='122.228.84.103', port=7777) at 0x70636a080e10>, 'Connection to 122.228.84.103 timed out. (connect timeout=10)'))"
     },
     {
       "name": "剖云",
@@ -135,22 +147,10 @@
       "reason": "HTTPSConnectionPool(host='chaxun.truechat365.com', port=443): Max retries exceeded with url: /?url= (Caused by NameResolutionError(\"HTTPSConnection(host='chaxun.truechat365.com', port=443): Failed to resolve 'chaxun.truechat365.com' ([Errno -2] Name or service not known)\"))"
     },
     {
-      "name": "王",
-      "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url=",
+      "name": "parwix1",
+      "url": "https://jx.parwix.com:4433/player/?url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='122.228.84.103', port=7777): Max retries exceeded with url: /api/?key=4Dk5tdayvY6NZufEMG&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='122.228.84.103', port=7777) at 0x7157656f4bd0>, 'Connection to 122.228.84.103 timed out. (connect timeout=10)'))"
-    },
-    {
-      "name": "小",
-      "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url=",
-      "ok": false,
-      "reason": "HTTPConnectionPool(host='43.136.176.188', port=91): Max retries exceeded with url: /api/?key=4ef232e96172b0bda78d393c695fe7c4&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='43.136.176.188', port=91) at 0x715764501910>, 'Connection to 43.136.176.188 timed out. (connect timeout=10)'))"
-    },
-    {
-      "name": "二",
-      "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url=",
-      "ok": false,
-      "reason": "HTTPConnectionPool(host='110.42.7.182', port=880): Max retries exceeded with url: /api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='110.42.7.182', port=880) at 0x7157656f7310>, 'Connection to 110.42.7.182 timed out. (connect timeout=10)'))"
+      "reason": "HTTPSConnectionPool(host='jx.parwix.com', port=4433): Max retries exceeded with url: /player/?url= (Caused by NameResolutionError(\"HTTPSConnection(host='jx.parwix.com', port=4433): Failed to resolve 'jx.parwix.com' ([Errno -2] Name or service not known)\"))"
     },
     {
       "name": "parwix2",
@@ -159,16 +159,16 @@
       "reason": "HTTPSConnectionPool(host='jx.parwix.com', port=4433): Max retries exceeded with url: /player/analysis.php?v= (Caused by NameResolutionError(\"HTTPSConnection(host='jx.parwix.com', port=4433): Failed to resolve 'jx.parwix.com' ([Errno -2] Name or service not known)\"))"
     },
     {
-      "name": "parwix1",
-      "url": "https://jx.parwix.com:4433/player/?url=",
-      "ok": false,
-      "reason": "HTTPSConnectionPool(host='jx.parwix.com', port=4433): Max retries exceeded with url: /player/?url= (Caused by NameResolutionError(\"HTTPSConnection(host='jx.parwix.com', port=4433): Failed to resolve 'jx.parwix.com' ([Errno -2] Name or service not known)\"))"
-    },
-    {
       "name": "油果",
       "url": "http://json.youguo520.top/fufeng/?url=",
       "ok": false,
       "reason": "HTTPConnectionPool(host='json.youguo520.top', port=80): Max retries exceeded with url: /fufeng/?url= (Caused by NameResolutionError(\"HTTPConnection(host='json.youguo520.top', port=80): Failed to resolve 'json.youguo520.top' ([Errno -2] Name or service not known)\"))"
+    },
+    {
+      "name": "jsonplayer",
+      "url": "https://jx.jsonplayer.com/player/?url=",
+      "ok": false,
+      "reason": "HTTPSConnectionPool(host='jx.jsonplayer.com', port=443): Max retries exceeded with url: /player/?url= (Caused by NameResolutionError(\"HTTPSConnection(host='jx.jsonplayer.com', port=443): Failed to resolve 'jx.jsonplayer.com' ([Errno -2] Name or service not known)\"))"
     },
     {
       "name": "EXO",
@@ -189,22 +189,22 @@
       "reason": "HTTPConnectionPool(host='json.84jia.com', port=80): Max retries exceeded with url: /home/api?type=ys&uid=335253&key=demprsyzBMQRVY0234&url= (Caused by NameResolutionError(\"HTTPConnection(host='json.84jia.com', port=80): Failed to resolve 'json.84jia.com' ([Errno -2] Name or service not known)\"))"
     },
     {
-      "name": "神秘的哥哥们",
-      "url": "http://api.888484.xyz/神秘哥哥/super.php?v=",
-      "ok": false,
-      "reason": "HTTPConnectionPool(host='api.888484.xyz', port=80): Max retries exceeded with url: /%E7%A5%9E%E7%A7%98%E5%93%A5%E5%93%A5/super.php?v= (Caused by NameResolutionError(\"HTTPConnection(host='api.888484.xyz', port=80): Failed to resolve 'api.888484.xyz' ([Errno -2] Name or service not known)\"))"
-    },
-    {
       "name": "肥猫最可爱",
       "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/jx.php?id=2&url=",
       "ok": false,
       "reason": "HTTP 502"
     },
     {
-      "name": "parwix稳定",
-      "url": "https://jx.bozrc.com:4433/player/?url=",
+      "name": "神秘的哥哥们",
+      "url": "http://api.888484.xyz/神秘哥哥/super.php?v=",
       "ok": false,
-      "reason": "HTTPSConnectionPool(host='jx.bozrc.com', port=4433): Max retries exceeded with url: /player/?url= (Caused by ConnectTimeoutError(<HTTPSConnection(host='jx.bozrc.com', port=4433) at 0x7157645191d0>, 'Connection to jx.bozrc.com timed out. (connect timeout=10)'))"
+      "reason": "HTTPConnectionPool(host='api.888484.xyz', port=80): Max retries exceeded with url: /%E7%A5%9E%E7%A7%98%E5%93%A5%E5%93%A5/super.php?v= (Caused by NameResolutionError(\"HTTPConnection(host='api.888484.xyz', port=80): Failed to resolve 'api.888484.xyz' ([Errno -2] Name or service not known)\"))"
+    },
+    {
+      "name": "VIP",
+      "url": "https://6.789bh.com/?url=",
+      "ok": false,
+      "reason": "HTTPSConnectionPool(host='6.789bh.com', port=443): Max retries exceeded with url: /?url= (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)')))"
     },
     {
       "name": "米饭",
@@ -213,10 +213,10 @@
       "reason": "HTTPSConnectionPool(host='api.json.icu', port=443): Max retries exceeded with url: /api/?key=b1f3b1a9e1c0a42ae969db10bd315a95&url= (Caused by NameResolutionError(\"HTTPSConnection(host='api.json.icu', port=443): Failed to resolve 'api.json.icu' ([Errno -2] Name or service not known)\"))"
     },
     {
-      "name": "VIP",
-      "url": "https://6.789bh.com/?url=",
+      "name": "全民",
+      "url": "http://api.wpsseo.cn/?v=",
       "ok": false,
-      "reason": "HTTPSConnectionPool(host='6.789bh.com', port=443): Max retries exceeded with url: /?url= (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)')))"
+      "reason": "HTTP 526"
     },
     {
       "name": "8090",
@@ -231,22 +231,22 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "全民",
-      "url": "http://api.wpsseo.cn/?v=",
+      "name": "parwix稳定",
+      "url": "https://jx.bozrc.com:4433/player/?url=",
       "ok": false,
-      "reason": "HTTP 526"
+      "reason": "HTTPSConnectionPool(host='jx.bozrc.com', port=4433): Max retries exceeded with url: /player/?url= (Caused by ConnectTimeoutError(<HTTPSConnection(host='jx.bozrc.com', port=4433) at 0x706365afa510>, 'Connection to jx.bozrc.com timed out. (connect timeout=10)'))"
     },
     {
       "name": "懒懒1",
       "url": "http://123.57.56.94:9931/lanlan/?url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='123.57.56.94', port=9931): Max retries exceeded with url: /lanlan/?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='123.57.56.94', port=9931) at 0x715764530fd0>, 'Connection to 123.57.56.94 timed out. (connect timeout=10)'))"
+      "reason": "HTTPConnectionPool(host='123.57.56.94', port=9931): Max retries exceeded with url: /lanlan/?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='123.57.56.94', port=9931) at 0x706365b12c90>, 'Connection to 123.57.56.94 timed out. (connect timeout=10)'))"
     },
     {
       "name": "巧技",
       "url": "http://pandown.pro/app/kkdy.php?url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /app/kkdy.php?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x715764501410>, 'Connection to pandown.pro timed out. (connect timeout=10)'))"
+      "reason": "HTTPConnectionPool(host='pandown.pro', port=80): Max retries exceeded with url: /app/kkdy.php?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='pandown.pro', port=80) at 0x706365aebb50>, 'Connection to pandown.pro timed out. (connect timeout=10)'))"
     },
     {
       "name": "赞赞",
@@ -258,19 +258,13 @@
       "name": "世界",
       "url": "http://175.178.183.192:84/api/?key=f3913eb3f85a8298b3e6e427b8712b2e&url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='175.178.183.192', port=84): Max retries exceeded with url: /api/?key=f3913eb3f85a8298b3e6e427b8712b2e&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='175.178.183.192', port=84) at 0x7157656f7c10>, 'Connection to 175.178.183.192 timed out. (connect timeout=10)'))"
+      "reason": "HTTPConnectionPool(host='175.178.183.192', port=84): Max retries exceeded with url: /api/?key=f3913eb3f85a8298b3e6e427b8712b2e&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='175.178.183.192', port=84) at 0x706365b00090>, 'Connection to 175.178.183.192 timed out. (connect timeout=10)'))"
     },
     {
       "name": "飞云",
       "url": "http://122.228.84.103:7777/api/?key=o9fQb0Jvz0qZzY19Jq&url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='122.228.84.103', port=7777): Max retries exceeded with url: /api/?key=o9fQb0Jvz0qZzY19Jq&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='122.228.84.103', port=7777) at 0x715764519dd0>, 'Connection to 122.228.84.103 timed out. (connect timeout=10)'))"
-    },
-    {
-      "name": "巧技二",
-      "url": "http://pan.qiaoji8.com/tvbox/gouzi.php?url=",
-      "ok": false,
-      "reason": "HTTPConnectionPool(host='pan.qiaoji8.com', port=80): Max retries exceeded with url: /tvbox/gouzi.php?url= (Caused by NewConnectionError(\"HTTPConnection(host='pan.qiaoji8.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "reason": "HTTPConnectionPool(host='122.228.84.103', port=7777): Max retries exceeded with url: /api/?key=o9fQb0Jvz0qZzY19Jq&url= (Caused by ConnectTimeoutError(<HTTPConnection(host='122.228.84.103', port=7777) at 0x706365af8350>, 'Connection to 122.228.84.103 timed out. (connect timeout=10)'))"
     },
     {
       "name": "-zui-",
@@ -282,13 +276,19 @@
       "name": "亮亮",
       "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='xiutan.shiyifacai.com', port=80): Max retries exceeded with url: /json/qingfeng.php?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='xiutan.shiyifacai.com', port=80) at 0x715764502890>, 'Connection to xiutan.shiyifacai.com timed out. (connect timeout=10)'))"
+      "reason": "HTTPConnectionPool(host='xiutan.shiyifacai.com', port=80): Max retries exceeded with url: /json/qingfeng.php?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='xiutan.shiyifacai.com', port=80) at 0x706365b104d0>, 'Connection to xiutan.shiyifacai.com timed out. (connect timeout=10)'))"
+    },
+    {
+      "name": "巧技二",
+      "url": "http://pan.qiaoji8.com/tvbox/gouzi.php?url=",
+      "ok": false,
+      "reason": "HTTPConnectionPool(host='pan.qiaoji8.com', port=80): Max retries exceeded with url: /tvbox/gouzi.php?url= (Caused by NewConnectionError(\"HTTPConnection(host='pan.qiaoji8.com', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     {
       "name": "左岸",
       "url": "http://122.228.84.103:5829/jx/?url=",
       "ok": false,
-      "reason": "HTTPConnectionPool(host='122.228.84.103', port=5829): Max retries exceeded with url: /jx/?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='122.228.84.103', port=5829) at 0x715764531a90>, 'Connection to 122.228.84.103 timed out. (connect timeout=10)'))"
+      "reason": "HTTPConnectionPool(host='122.228.84.103', port=5829): Max retries exceeded with url: /jx/?url= (Caused by ConnectTimeoutError(<HTTPConnection(host='122.228.84.103', port=5829) at 0x706368cce510>, 'Connection to 122.228.84.103 timed out. (connect timeout=10)'))"
     }
   ],
   "live_sources": [
@@ -309,6 +309,6 @@
     "sites": 19,
     "parses": 16,
     "lives": 0,
-    "elapsed_seconds": 38.77
+    "elapsed_seconds": 43.17
   }
 }
